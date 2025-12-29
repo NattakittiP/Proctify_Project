@@ -461,11 +461,11 @@ This project demonstrates:
 
 ## 🤝 Team Contributions
 
-- **Ohm - 1143531**: Face Recognition (InsightFace integration, embedding building)
-- **Chris - 1143565**: Head Pose Detection (Left/Right orientation)
-- **Felix - 1143550**: Combined system, Flask web app, database logging, liveness Detection (Anti-spoofing, web interface)
-- **Tae - 1143566**: UI/UX design
-- **Peter - 1143567**: Testing, presentation
+- **Nattakitti Piyavechvirat - 1143531**: Face Recognition (InsightFace integration, embedding building)
+- **Huynh Chan Thanh - 1143565**: Head Pose Detection (Left/Right orientation)
+- **Pham Vo Phi Phi - 1143550**: Combined system, Flask web app, database logging, liveness Detection (Anti-spoofing, web interface)
+- **Sirapat Khongkha - 1143566**: UI/UX design
+- **Phan Thai Phong - 1143567**: Testing, presentation
 
 ---
 
@@ -477,11 +477,10 @@ Educational project for Yuan Ze University (IBPI Program)
 
 ## 👨‍💻 Author Contact
 
-**Name**: Felix - 范家豪  
-**Student ID**: 1143550  
+**Name**: Nattakitti Piyavechvirat 
 **University**: Yuan Ze University, Taiwan  
 **Program**: International Bachelor's Program in Informatics  
-**Email**: phiphi.pham@outlook.com
+**Email**: Ohm19nattakitti@gmail.com
 
 ---
 
@@ -505,9 +504,3 @@ Educational project for Yuan Ze University (IBPI Program)
 - OpenCV: https://opencv.org
 - Flask: https://flask.palletsprojects.com
 - MediaPipe: https://mediapipe.dev
-
----
-
-**Last Updated**: December 30, 2025  
-**Version**: 2.0 - Production Ready  
-**Status**: ✅ Complete for Week 17 Submission
