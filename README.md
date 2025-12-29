@@ -477,7 +477,7 @@ Educational project for Yuan Ze University (IBPI Program)
 
 ## 👨‍💻 Author Contact
 
-**Name**: Nattakitti Piyavechvirat 
+**Name**: Nattakitti Piyavechvirat<br> 
 **University**: Yuan Ze University, Taiwan  
 **Program**: International Bachelor's Program in Informatics  
 **Email**: Ohm19nattakitti@gmail.com
